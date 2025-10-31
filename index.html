@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>XV Años de Regina</title>
+
+  <!-- Favicon -->
+  <link rel="icon" href="fabicon.png" type="image/png">
+
+  <!-- Iconos -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <iframe 
+      src="https://www.youtube.com/embed/LZeIDM0eWG8?autoplay=1&mute=1&loop=1&playlist=LZeIDM0eWG8"
+      title="Video XV Años Regina" 
+      frameborder="0" 
+      allow="autoplay; fullscreen">
+    </iframe>
+
+    <div>
+      <h1>Los XV Años de Regina</h1>
+      <p>¡Una noche mágica te espera! ✨</p>
+      <a class="btn" id="playMusic">🎵 Activar música</a>
+    </div>
+  </header>
+
+  <section class="invitacion">
+    <img src="flor1.png" class="flor top-left" />
+    <img src="flor2.png" class="flor bottom-right" />
+    <h2>Con mucho cariño...</h2>
+    <p>Te invitamos a compartir este momento especial en la vida de <strong>Regina Sánchez Saldierna</strong>.</p>
+    <p style="font-style:italic; color:#777; max-width:500px; margin:15px auto;">
+      “Hay momentos que se viven solo una vez... y este será uno de ellos.”
+    </p>
+
+    <div class="sorpresa">
+      🌸 <strong>Importante:</strong> Es una <u>fiesta sorpresa</u>, Regina aún no sabe nada.  
+      ¡Tu presencia será parte del secreto! 🤫
+    </div>
+    <div class="divider"></div>
+  </section>
+
+  <section class="cronograma">
+    <h2>Recepción y Fiesta</h2>
+
+    <div class="event">
+      <i class="fa-solid fa-champagne-glasses"></i>
+      <h3>5:00 PM a 11:00 PM</h3>
+      <p>Jardín Los Abedules</p>
+      <a class="btn" href="https://maps.app.goo.gl/VMc5DCUt2KtsMCEx8" target="_blank">Ver ubicación</a>
+    </div>
+  </section>
+<section class="confirmacion">
+  <div class="countdown-wrapper">
+    <div class="countdown-title">Save the date</div>
+    <div id="countdown" class="countdown"></div>
+
+    <!-- Botón para guardar la fecha -->
+    <a 
+      href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=XV+A%C3%B1os+de+Regina&dates=20251115T230000Z/20251116T050000Z&details=Fiesta+de+XV+A%C3%B1os+de+Regina+S%C3%A1nchez+Saldierna&location=Jard%C3%ADn+Los+Abedules&sf=true&output=xml"
+      target="_blank"
+      class="btn calendar-btn"
+    >
+      📅 Guardar la fecha
+    </a>
+  </div>
+</section>
+
+  <section class="confirmacion">
+
+  <h2>💌 Confirma tu asistencia</h2>
+  <p>Por favor, confirma tu asistencia antes del evento:</p>
+
+  <!-- Botón que muestra el formulario -->
+  <button id="showFormBtn" class="btn">Confirmar asistencia 💌</button>
+
+  <!-- Formulario oculto -->
+  <form 
+    id="confirmForm"
+    action="https://formspree.io/f/mgvpneqb" 
+    method="POST" 
+    class="confirm-form hidden"
+  >
+    <label>
+      Nombre Completo
+      <input type="text" name="name" required>
+    </label>
+
+    <label>
+      ¿Cuántas personas asistirán?
+      <input type="number" name="numero" min="1" required>
+    </label>
+
+    <label>
+      Correo Electrónico
+      <input type="email" name="email" required>
+    </label>
+
+    <label>
+      Teléfono
+      <input type="text" name="cel" required>
+    </label>
+
+    <button type="submit" class="btn">Enviar Confirmación</button>
+  </form>
+</section>
+
+
+  <footer>
+    Con cariño, Gerardo y Lizbeth 💖 | 2025
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
